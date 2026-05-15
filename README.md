@@ -26,9 +26,6 @@ A sleek, professional, and full-stack Expense Tracker application built with **F
 - **Deployment:** Vercel
 - **Communication:** REST API (http)
 
-## 📸 Screenshots (Optional)
-> *Tip: Add your app screenshots or a GIF here to make it look even better!*
-
 ## 🚀 Getting Started
 
 ### Prerequisites
